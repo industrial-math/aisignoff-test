@@ -1,0 +1,1 @@
+Disposable static-mode mixed-change fixture.
