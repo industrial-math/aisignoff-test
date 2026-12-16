@@ -1,1 +1,1 @@
-Disposable test of separate candidate and protection results.
+Disposable mixed code and history-adoption test.

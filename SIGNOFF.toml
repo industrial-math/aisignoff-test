@@ -1,0 +1,5 @@
+version = 4
+
+[history]
+enabled = true
+default-branch = "main"
