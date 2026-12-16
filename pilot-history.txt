@@ -1,0 +1,3 @@
+Disposable history-mode mixed-change fixture.
+
+Harmless mixed-change smoke test.
