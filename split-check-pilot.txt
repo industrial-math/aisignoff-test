@@ -1,1 +1,1 @@
-Disposable mixed code and history-adoption test.
+Disposable mixed code and static-configuration test.
