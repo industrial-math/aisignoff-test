@@ -3,5 +3,3 @@ version = 4
 [history]
 enabled = true
 default-branch = "codex/pilot-history-base"
-
-# test history protection
